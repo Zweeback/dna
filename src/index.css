@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  --color-cosmic-950: #070913;
+  --color-cosmic-900: #0c0f24;
+  --color-cosmic-800: #141936;
+  --color-cosmic-700: #232a54;
+  --color-cosmic-600: #3a447c;
+  --color-cosmic-500: #5865f2;
+  --color-cosmic-400: #7c88ff;
+  --color-cosmic-300: #9fa9ff;
+  --color-cosmic-100: #eef2ff;
+}
+
+body {
+  background-color: var(--color-cosmic-950);
+  color: var(--color-cosmic-100);
+  font-family: var(--font-sans);
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(88, 101, 242, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(124, 136, 255, 0.08) 0%, transparent 40%);
+  background-attachment: fixed;
+}

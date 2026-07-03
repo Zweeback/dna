@@ -1,0 +1,6 @@
+{
+  "name": "DNA Matrix",
+  "description": "An elegant, interactive simulator for bio-digital DNA data encoding and retrieval under biophysical homopolymer and GC-content constraints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

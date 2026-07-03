@@ -1,0 +1,79 @@
+{
+  "entities": {
+    "UserPoolData": {
+      "title": "UserPoolData",
+      "description": "Information representing a saved DNA sequence simulation run.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "The Google User UUID who created this pool"
+        },
+        "name": {
+          "type": "string",
+          "description": "User custom name for the saved pool"
+        },
+        "inputText": {
+          "type": "string",
+          "description": "The exact source text that was encoded"
+        },
+        "payloadSizeBytes": {
+          "type": "number",
+          "description": "Original file size metrics"
+        },
+        "useXORRedundancy": {
+          "type": "boolean",
+          "description": "Whether XOR erasure parity coding was active"
+        },
+        "lossRate": {
+          "type": "number",
+          "description": "Simulated environmental decay packet drop rate"
+        },
+        "mutationRate": {
+          "type": "number",
+          "description": "Simulated environmental nucleobase mutation rate"
+        },
+        "oligosJson": {
+          "type": "string",
+          "description": "JSON string description of all generated oligos"
+        },
+        "decodedText": {
+          "type": "string",
+          "description": "The state of reconstructed string"
+        },
+        "reconstructionSuccess": {
+          "type": "boolean",
+          "description": "Whether reconstruction succeeded"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last modification"
+        }
+      },
+      "required": [
+        "ownerId",
+        "name",
+        "inputText",
+        "payloadSizeBytes",
+        "useXORRedundancy",
+        "lossRate",
+        "mutationRate",
+        "decodedText",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/pools/{poolId}": {
+      "schema": "UserPoolData",
+      "description": "Structured directory collection for user saved DNA simulation models."
+    }
+  }
+}
